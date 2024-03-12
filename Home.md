@@ -15,7 +15,7 @@ Lucca Pivoto - TIA: 32314639
 
 **Identifique os clientes, usuários e demais envolvidos/impactados com o produto:** Pessoas que moram em áreas afastadas da  cidade e que precisam de terapia.
 
-**Identifique os principais critérios de qualidade para o produto: **
+**Identifique os principais critérios de qualidade para o produto:** 
 O produto seria de fácil acesso, com uma interface amigável para novos usuários que atenderia a todas as faixas de idade. Diminuindo a burocracia entre paciente e psicólogo, consequentemente facilitaria o processo de conseguir ajuda, além do aplicativo servir como um ambiente seguro para consultas, também ajudaria a encontrar profissionais qualificados para cada tipo de pessoa.
 
 **Modelo de caso de uso:**
