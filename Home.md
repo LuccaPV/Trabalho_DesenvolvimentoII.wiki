@@ -22,8 +22,9 @@ O produto seria de fácil acesso, com uma interface amigável para novos usuári
 ![UseCaseDiagram1](https://github.com/LuccaPV/Trabalho_DesenvolvimentoII/assets/146880715/4b0c62e7-19d3-41df-ae5b-71b8156d881b)
 
 **Identificar casos de uso de negócio por ator (cumprir metas do usuário):**
-Psicólogo-Fazer login. Verificar formação. Disponibilizar agenda. Acessar relatórios paciente.
-Paciente- Fazer login.Relatar como foi o seu dia. Marcar a consulta com o psicólogo.
+Psicólogo- Fazer login. Verificar formação. Disponibilizar agenda. Acessar relatórios paciente.
+Paciente- Fazer login. Relatar como foi o seu dia. Marcar a consulta com o psicólogo.
+Equipe - Verificar documentos do psicólogo profissional.
 
 **Descrever os casos de uso de forma resumida:** O caso de uso se inicia quando o paciente baixa o app. De início, o paciente realiza o login, e por escrito, inicia o relato de como foi o seu dia.Em seguida,  o paciente acessa a disponibilidade de psicólogos e de consultas, que são disponibilizadas quando o psicólogo faz o login e comprovam a formação completa na área de psicologia. Durante a consulta, o psicólogo tem acesso ao relatório dos relatos que o paciente fez diariamente no aplicativo, e assim prossegue a consulta online.
 
