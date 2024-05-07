@@ -11,7 +11,7 @@ Lucca Pivoto - TIA: 32314639
 ## Quais pontos do padrão GRASP nós utilizamos?
 
 ### 1.Especialista em Informação:
-O padrão foi aplicado para atribuir a responsabilidade de gerenciar as informações de planos e datas de atendimento à classe Agenda. Essa classe possui o conhecimento sobre a disponibilidade de planos e datas, tornando-a a mais adequada para gerenciar essas informações.
+O padrão foi aplicado para atribuir a responsabilidade de gerenciar as informações de planos e datas de atendimento à classe Agenda. Essa classe possui o conhecimento sobre a disponibilidade de planos e datas, tornando-a a mais adequada para gerenciar essas informações.<br>
 **Motivação:**
 * A classe Agenda possui acesso direto aos dados de planos e datas de atendimento, o que facilita a manipulação e consulta desses dados.
 * A aplicação do padrão promove a coesão da classe Agenda, concentrando em um único local a responsabilidade pelas informações de planos e datas de atendimento.
