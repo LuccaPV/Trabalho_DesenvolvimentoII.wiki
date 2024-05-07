@@ -18,7 +18,7 @@ O padrão foi aplicado para atribuir a responsabilidade de gerenciar as informa�
 * Facilita a manutenção do código, pois as alterações nas informações de planos e datas de atendimento serão centralizadas na classe Agenda.
 
 ### 2.Creator:
-O padrão Creator foi aplicado para atribuir a responsabilidade de criar instâncias das classes Consulta à classe ctlContrato. Essa classe possui o contexto necessário para criar essas instâncias, como as informações do usuário e os dados do plano selecionado.
+O padrão Creator foi aplicado para atribuir a responsabilidade de criar instâncias das classes Consulta à classe ctlContrato. Essa classe possui o contexto necessário para criar essas instâncias, como as informações do usuário e os dados do plano selecionado.<br>
 **Motivação:**
 * A classe ctlContrato possui acesso direto às informações do usuário e aos dados do plano selecionado, o que facilita a criação das instâncias das classes Consulta.
 * A aplicação do padrão Creator promove a coesão da classe ctlContrato, concentrando em um único local a responsabilidade pela criação das instâncias das classes Consulta.
